@@ -14,7 +14,17 @@ const nextConfig = {
   },
   // /produk dulu satu halaman produk tunggal; kini katalog ada di /koleksi.
   async redirects() {
-    return [{ source: '/produk', destination: '/koleksi', permanent: true }]
+    return [
+      { source: '/produk', destination: '/koleksi', permanent: true },
+      // Foto ini sudah diganti, tetapi Google masih mencari berkas lamanya: arahkan ke foto penggantinya.
+      { source: '/images/p2.jpg', destination: '/images/produk/bullet.webp', permanent: true },
+      { source: '/images/p3.jpg', destination: '/images/produk/duo.webp', permanent: true },
+      { source: '/images/p4.jpg', destination: '/images/produk/kit.webp', permanent: true },
+      { source: '/images/p5.jpg', destination: '/images/produk/set.webp', permanent: true },
+      { source: '/images/p7.jpg', destination: '/images/produk/wand.webp', permanent: true },
+      { source: '/images/p8.jpg', destination: '/images/produk/remote.webp', permanent: true },
+      { source: '/images/p14.jpeg', destination: '/images/produk/pelumas.webp', permanent: true },
+    ]
   },
 };
 
